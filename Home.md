@@ -7,9 +7,9 @@ The [real wiki][1] lives elsewhere, but I'll provide some links here.
   * [Command line reference][5] for more details.
   * [Graphical user interface][6] aids in correcting errors, manually tracking, and checking results.
 
-[1]: http://www.neuroptikon.org/projects/display/MyersLab/Whisker+Tracking
-[2]: http://www.neuroptikon.org/projects/display/MyersLab/Whisker+Tracking+Downloads
-[3]: http://www.neuroptikon.org/projects/display/MyersLab/Whisker+Tracking+Installation
-[4]: http://www.neuroptikon.org/projects/display/MyersLab/Whisker+Tracking+Tutorial
-[5]: http://www.neuroptikon.org/projects/display/MyersLab/Whisker+Tracking+Command+Line+Reference
-[6]: http://www.neuroptikon.org/projects/display/MyersLab/Whisker+Tracing+GUI
+[1]: http://research.janelia.org/labs/display/MyersLab/Whisker+Tracking
+[2]: http://research.janelia.org/labs/display/MyersLab/Whisker+Tracking+Downloads
+[3]: http://research.janelia.org/labs/display/MyersLab/Whisker+Tracking+Installation
+[4]: http://research.janelia.org/labs/display/MyersLab/Whisker+Tracking+Tutorial
+[5]: http://research.janelia.org/labs/display/MyersLab/Whisker+Tracking+Command+Line+Reference
+[6]: http://research.janelia.org/labs/display/MyersLab/Whisker+Tracing+GUI
