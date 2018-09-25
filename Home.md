@@ -1,4 +1,4 @@
-The [real wiki][1] lives elsewhere, but I'll provide some links here.
+# [Downloads and more info][1]
 
 ## Starting points
   * [Downloads][2] Installers for win32 and win64.  Packaged binaries for OSX 10.5+, and Linux.
